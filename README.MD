@@ -61,7 +61,7 @@ flowchart LR
 1. **Instalação do Docker desktop**
 1. **Clone o repositório** 
     ```bash
-    git clone git@github.com:souzapaulosergio/techchallenge_fase4.git
+    git clone git@github.com:souzapaulosergio/techchallenge_v2.git
 
 3. **Crie a ambiente virtual
     ````bash
