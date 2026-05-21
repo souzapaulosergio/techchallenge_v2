@@ -1,0 +1,18 @@
+apiVersion: 1
+
+datasources:
+  - name: Prometheus
+    type: prometheus
+    access: proxy
+    url: http://prometheus:9090
+    isDefault: false
+
+  - name: SQLite
+    uid: sqlite-b3
+    type: frser-sqlite-datasource
+    access: proxy
+    editable: false
+    
+    jsonData:
+      path: /data/b3.db
+  

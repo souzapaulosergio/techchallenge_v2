@@ -1,0 +1,22 @@
+artifact_path: file:C:/POSTECH/techchallenge_v2/mlruns/0/models/m-2dcfbca967c541008d1c4917797c8729/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.13.0
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.21.0
+    model_type: keras
+    save_format: tf
+mlflow_version: 3.12.0
+model_id: m-2dcfbca967c541008d1c4917797c8729
+model_size_bytes: 149655
+model_uuid: m-2dcfbca967c541008d1c4917797c8729
+prompts: null
+run_id: 64921b0d220649d0943b159a8487be5b
+utc_time_created: '2026-05-06 00:10:45.310805'
